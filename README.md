@@ -62,11 +62,11 @@
 
 | Project | Description | Tech |
 |---|---|---|
+| 🌌 **[Aurora Cast](https://github.com/FahimOrko/aurora-cast)** - Aurora Forecast API & AI Voice Agent | TypeScript API that combines aurora activity and weather data into hourly visibility scores, resolves spoken city names, and powers a Vapi AI voice agent that gives Northern Lights forecasts by phone and can optionally schedule Google Calendar reminders. **[▶️ Demo Video](https://lnkd.in/p/dEuuyCqx)** | TypeScript, Node.js, Express, Zod, Axios, Vapi, Google Calendar |
 | 🐾 **[Pokedex](https://github.com/FahimOrko/Pokedex)** - Interactive CLI Pokémon Explorer | TypeScript CLI tool using the official PokéAPI to explore locations, encounter and catch Pokémon with probability-based mechanics, and build a personal Pokédex - with a 5-hour TTL caching layer to cut down on API calls | TypeScript, Node.js, PokéAPI, Vitest |
 | 🏡 **[The Blue Oasis](https://the-blue-oasis-lovat.vercel.app/)** - Cottage Booking Web App | Full-stack booking platform with real-time availability checks, NextAuth authentication, and secure session management | Next.js, NextAuth, Supabase, Tailwind CSS |
 | 🎨 **[Portfolio-v3](https://portfolio-v3-two-peach.vercel.app/)** - Interactive Portfolio Website *(deprecated)* | A modern portfolio showcasing interactive design and smooth animations, with physics-based interactions using Matter.js. A new version is coming this year. | Next.js, GSAP, Tailwind CSS, Matter.js |
 | 🚆 **[TrackFinn](https://track-finn.vercel.app/)** - Real-Time Train Tracker | React app using the official VR API + Mapbox GL JS for live train tracking, real-time data viz, and advanced search filters | React, ReactQuery, Formik, Yup, Mapbox GL JS, Framer Motion |
-
 ---
 
 ### 🌍 Leadership Highlight
