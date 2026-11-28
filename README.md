@@ -1,21 +1,22 @@
 <h1 align="center">Hi there, I'm Fahim 👋</h1>
-<h3 align="center">Backend-focused Software Developer | AI Systems & Full-Stack Web</h3>
+<h3 align="center">Full-Stack Software Developer | AI Systems & Backend-Focused</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/fahim-abrar-orko-2a211524a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:fahimorko4122@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Location-Kokkola%2C%20Finland-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Location-Turku%2C%20Finland-blueviolet?style=for-the-badge" />
 </p>
 
 ---
 
 ### 🚀 About Me
 
-- 🎓 Just wrapped up my **Bachelor of Information Technology** at **Centria University of Applied Sciences** (June 2026)
+- 🎓 Graduated with a **Bachelor of Information Technology** from **Centria University of Applied Sciences** (June 2026)
 - 🛠️ I build **AI-driven systems**, **REST APIs**, and **full-stack web apps** - and I genuinely enjoy the backend more than anyone probably should
+- 🏆 I do **hackathons** regularly: building unfamiliar things from scratch, end to end, under a deadline (see MoveMate and Threadline below)
 - 🤖 Recently spent my time as an **RDI Student Assistant**, designing multi-assistant AI architectures and API gateways for a publicly funded voice automation project (PUDDES)
 - 💼 Before that, I was a **Software Development Intern at BrainBites AI**, migrating UI from Vue to React/TypeScript and automating workflows with Puppeteer + Slack
-- 🇫🇮 Currently on the hunt for a **junior developer role in Finland** - if you're hiring or know someone who is, let's talk!
+- 🇫🇮 Based in **Turku** and looking for a **junior developer role anywhere in Finland** - if you're hiring or know someone who is, let's talk!
 - 🗣️ I speak English & Bangla fluently, and I'm leveling up my Finnish (currently at A1 - *moi!*)
 
 ---
@@ -29,6 +30,8 @@
   <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
   <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" />
 </p>
 
@@ -39,6 +42,7 @@
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
 </p>
@@ -51,10 +55,21 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square&logo=openrouter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
   <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" />
   <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" />
 </p>
+
+---
+
+### 🏆 Hackathon Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| 🏠 **[MoveMate](https://github.com/FahimOrko/movemate)** - AI Move-In Evidence Report *(JunctionX Turku, If insurance challenge)* | Helps renters prove what condition a home was in on day one. You photograph each room, a vision model compares them with the listing photos, you confirm every finding, and MoveMate freezes it into a dated, landlord-ready report. Guided in phases from checklist to settling in, with If home insurance highlighted. Runs fully in Docker and still works by hand when the AI is down. **[▶️ Pitch](https://www.youtube.com/watch?v=gIWQTVlLvH4)** · **[▶️ Walkthrough](https://youtu.be/_bEXEd1xQx8)** | TypeScript, Express 5, React, Vite, TanStack Query, PostgreSQL, Drizzle, Zod, OpenRouter (vision), Docker, Nginx |
+| 🧵 **[Threadline](https://github.com/FahimOrko/lindstrom-value-review)** - Customer Value Review *(Lindström x Since AI Hackathon 2026)* | Turns a year of Lindström workwear service into a customer value review. Account managers get a dashboard (garments, costs, environmental footprint, sites) and customers get a short story-game review with an exportable report. Every number comes from one calculation engine and shows its source with "Show math" explainers. **[🌐 Live App](https://lindstrom-value-review.vercel.app/)** · **[▶️ Demo Video](https://youtu.be/wKhfGThETrM)** | Next.js 16, React 19, TypeScript, Tailwind CSS 4, shadcn/ui, Recharts, Motion, Zod, Vitest, Vercel |
 
 ---
 
@@ -67,6 +82,7 @@
 | 🏡 **[The Blue Oasis](https://the-blue-oasis-lovat.vercel.app/)** - Cottage Booking Web App | Full-stack booking platform with real-time availability checks, NextAuth authentication, and secure session management | Next.js, NextAuth, Supabase, Tailwind CSS |
 | 🎨 **[Portfolio-v3](https://portfolio-v3-two-peach.vercel.app/)** - Interactive Portfolio Website *(deprecated)* | A modern portfolio showcasing interactive design and smooth animations, with physics-based interactions using Matter.js. A new version is coming this year. | Next.js, GSAP, Tailwind CSS, Matter.js |
 | 🚆 **[TrackFinn](https://track-finn.vercel.app/)** - Real-Time Train Tracker | React app using the official VR API + Mapbox GL JS for live train tracking, real-time data viz, and advanced search filters | React, ReactQuery, Formik, Yup, Mapbox GL JS, Framer Motion |
+
 ---
 
 ### 🌍 Leadership Highlight
@@ -84,4 +100,4 @@ Led a 5-member international team (with German partners) to build a disaster-res
 
 ---
 
-<p align="center">📫 Open to junior developer opportunities in Finland - reach out anytime!</p>
+<p align="center">📫 Open to junior developer opportunities anywhere in Finland - reach out anytime!</p>
