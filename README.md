@@ -12,9 +12,10 @@
 ### 🚀 About Me
 
 - 🎓 Graduated with a **Bachelor of Information Technology** from **Centria University of Applied Sciences** (June 2026)
+- 🧑‍💻 Currently interning at **Twinverse**, building a new internal tool from scratch. Working with **Domain-Driven Design** for modeling, **spec-driven development** for planning and **agentic development** with AI coding agents for building, with a senior developer reviewing my work along the way
 - 🛠️ I build **AI-driven systems**, **REST APIs**, and **full-stack web apps** - and I genuinely enjoy the backend more than anyone probably should
 - 🏆 I do **hackathons** regularly: building unfamiliar things from scratch, end to end, under a deadline (see MoveMate and Threadline below)
-- 🤖 Recently spent my time as an **RDI Student Assistant**, designing multi-assistant AI architectures and API gateways for a publicly funded voice automation project (PUDDES)
+- 🤖 Previously spent my time as an **RDI Student Assistant at Centria UAS**, designing multi-assistant AI architectures and API gateways for a publicly funded voice automation project (PUDDES)
 - 💼 Before that, I was a **Software Development Intern at BrainBites AI**, migrating UI from Vue to React/TypeScript and automating workflows with Puppeteer + Slack
 - 🇫🇮 Based in **Turku** and looking for a **junior developer role anywhere in Finland** - if you're hiring or know someone who is, let's talk!
 - 🗣️ I speak English & Bangla fluently, and I'm leveling up my Finnish (currently at A1 - *moi!*)
@@ -39,25 +40,40 @@
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
   <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
 </p>
 
-**Languages & Tools**
+**Methods & AI Tooling**
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Domain--Driven_Design-5A29E4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Spec--Driven_Development-0F172A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Agentic_Development-D97757?style=flat-square" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square" />
+  <img src="https://img.shields.io/badge/Microservices-2496ED?style=flat-square" />
+</p>
+
+**Languages & DevOps**
+<p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square&logo=openrouter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hetzner-D50C2D?style=flat-square&logo=hetzner&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
+</p>
+
+**Maps**
+<p>
   <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" />
   <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" />
 </p>
