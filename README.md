@@ -12,10 +12,10 @@
 ### 🚀 About Me
 
 - 🎓 Graduated with a **Bachelor of Information Technology** from **Centria University of Applied Sciences** (June 2026)
-- 🧑‍💻 Currently interning at **Twinverse**, building a new internal tool from scratch. Working with **Domain-Driven Design** for modeling, **spec-driven development** for planning and **agentic development** with AI coding agents for building, with a senior developer reviewing my work along the way
+- 🧑‍💻 Currently interning at **Twinverse**, designing a new internal project management tool. Working with **Domain-Driven Design** for modeling and **spec-driven development** for planning, with implementation through **agentic development** coming next
 - 🛠️ I build **AI-driven systems**, **REST APIs**, and **full-stack web apps** - and I genuinely enjoy the backend more than anyone probably should
-- 🏆 I do **hackathons** regularly: building unfamiliar things from scratch, end to end, under a deadline (see MoveMate and Threadline below)
-- 🤖 Previously spent my time as an **RDI Student Assistant at Centria UAS**, designing multi-assistant AI architectures and API gateways for a publicly funded voice automation project (PUDDES)
+- 🏆 I compete in **hackathons** regularly, building working products from scratch in 24 to 72 hours (most recently Since AI Hackathon, JunctionX Turku, JunctionX Vaasa and Junction 2025; see MoveMate and Threadline below)
+- 🤖 Previously an **RDI Student Assistant at Centria UAS**, where I built voice AI agents on VAPI, the central API gateway and microservices for a publicly funded voice automation project (PUDDES), and ran its first internal pilot
 - 💼 Before that, I was a **Software Development Intern at BrainBites AI**, migrating UI from Vue to React/TypeScript and automating workflows with Puppeteer + Slack
 - 🇫🇮 Based in **Turku** and looking for a **junior developer role anywhere in Finland** - if you're hiring or know someone who is, let's talk!
 - 🗣️ I speak English & Bangla fluently, and I'm leveling up my Finnish (currently at A1 - *moi!*)
@@ -50,6 +50,8 @@
 
 **Methods & AI Tooling**
 <p>
+  <img src="https://img.shields.io/badge/VAPI-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/LLM_Integration-6566F1?style=flat-square" />
   <img src="https://img.shields.io/badge/Domain--Driven_Design-5A29E4?style=flat-square" />
   <img src="https://img.shields.io/badge/Spec--Driven_Development-0F172A?style=flat-square" />
   <img src="https://img.shields.io/badge/Agentic_Development-D97757?style=flat-square" />
@@ -74,6 +76,7 @@
 
 **Maps**
 <p>
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" />
   <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" />
 </p>
@@ -103,8 +106,8 @@
 
 ### 🌍 Leadership Highlight
 
-**Development Jam @ Centria UAS** - Front-End Team Lead
-Led a 5-member international team (with German partners) to build a disaster-response web platform, delivering an MVP in just 6 weeks. Standardized dev practices, ran GitHub workflows, and shipped interactive earthquake aftershock visualizations.
+**Front-End Team Lead** - Centria x Hochschule Darmstadt, Erasmus+ Project (2024)
+Led the 3-person front-end team of a 6-person Finnish-German team building a disaster information web app with ML earthquake predictions, handling REST API integration with Node.js, Express, Tailwind CSS and Leaflet.js.
 
 ---
 
