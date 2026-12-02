@@ -12,7 +12,7 @@
 ### 🚀 About Me
 
 - 🎓 Graduated with a **Bachelor of Information Technology** from **Centria University of Applied Sciences** (June 2026)
-- 🧑‍💻 Currently interning at **Twinverse**, designing a new internal project management tool. Working with **Domain-Driven Design** for modeling and **spec-driven development** for planning, with implementation through **agentic development** coming next
+- 🧑‍💻 Currently interning at **Twinverse**, designing a new internal project management tool. Working with **Domain-Driven Design** for modeling and **spec-driven development** for planning, with implementation through **agentic development**
 - 🛠️ I build **AI-driven systems**, **REST APIs**, and **full-stack web apps** - and I genuinely enjoy the backend more than anyone probably should
 - 🏆 I compete in **hackathons** regularly, building working products from scratch in 24 to 72 hours (most recently Since AI Hackathon, JunctionX Turku, JunctionX Vaasa and Junction 2025; see MoveMate and Threadline below)
 - 🤖 Previously an **RDI Student Assistant at Centria UAS**, where I built voice AI agents on VAPI, the central API gateway and microservices for a publicly funded voice automation project (PUDDES), and ran its first internal pilot
